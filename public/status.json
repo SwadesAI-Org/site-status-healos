@@ -1364,7 +1364,12 @@
       "state": "ongoing",
       "started_at": "2026-12-01T14:06:16.000Z",
       "ended_at": null,
-      "updates": []
+      "updates": [
+        {
+          "at": "2026-12-28T04:02:58.933Z",
+          "words": "A problem affecting HealOS.ai that we fixed earlier has come back, and we are working on it again. It began 27 days ago. Our next update will follow within 30 minutes, or sooner if anything changes."
+        }
+      ]
     },
     {
       "id": "9b0924a1-062f-4a01-bcd3-9767b2326abd",
@@ -1911,5 +1916,5 @@
       "updates": []
     }
   ],
-  "written_at": "2026-12-28T04:01:56.100Z"
+  "written_at": "2026-12-28T04:02:58.933Z"
 }
