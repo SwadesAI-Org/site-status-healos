@@ -472,6 +472,10 @@
       "ended_at": null,
       "updates": [
         {
+          "at": "2026-12-28T07:17:05.460Z",
+          "words": "We are investigating a problem affecting HealOS.ai. It began 46 hours ago. No new error reports have been recorded since our last update. Our next update will follow within 30 minutes, or sooner if anything changes."
+        },
+        {
           "at": "2026-12-28T06:45:00.589Z",
           "words": "We are investigating a problem affecting HealOS.ai. It began 45 hours ago. No new error reports have been recorded since our last update. Our next update will follow within 30 minutes, or sooner if anything changes."
         },
@@ -1377,7 +1381,7 @@
       ]
     },
     {
-      "id": "e1089dd0-fd68-4921-bab8-497b9b1259b4",
+      "id": "9bf5f06e-f754-49bc-8bc7-becbea729838",
       "impact": "Major outage",
       "state": "ongoing",
       "started_at": "2026-12-07T19:00:20.000Z",
@@ -1420,6 +1424,43 @@
       "started_at": "2026-12-07T19:00:20.000Z",
       "ended_at": "2026-12-08T05:00:20.000Z",
       "updates": []
+    },
+    {
+      "id": "e1089dd0-fd68-4921-bab8-497b9b1259b4",
+      "impact": "Major outage",
+      "state": "ongoing",
+      "started_at": "2026-12-07T19:00:20.000Z",
+      "ended_at": null,
+      "updates": [
+        {
+          "at": "2026-12-28T07:17:05.460Z",
+          "words": "We are investigating a problem affecting HealOS.ai. It began 21 days ago. No new error reports have been recorded since our last update. Our next update will follow within 30 minutes, or sooner if anything changes."
+        },
+        {
+          "at": "2026-12-28T06:45:00.589Z",
+          "words": "We are investigating a problem affecting HealOS.ai. It began 21 days ago. No new error reports have been recorded since our last update. Our next update will follow within 30 minutes, or sooner if anything changes."
+        },
+        {
+          "at": "2026-12-28T06:12:35.472Z",
+          "words": "We are investigating a problem affecting HealOS.ai. It began 20 days ago. No new error reports have been recorded since our last update. Our next update will follow within 30 minutes, or sooner if anything changes."
+        },
+        {
+          "at": "2026-12-28T05:39:59.861Z",
+          "words": "We are investigating a problem affecting HealOS.ai. It began 20 days ago. No new error reports have been recorded since our last update. Our next update will follow within 30 minutes, or sooner if anything changes."
+        },
+        {
+          "at": "2026-12-28T05:05:45.059Z",
+          "words": "We are investigating a problem affecting HealOS.ai. It began 20 days ago. No new error reports have been recorded since our last update. Our next update will follow within 30 minutes, or sooner if anything changes."
+        },
+        {
+          "at": "2026-12-28T04:33:45.853Z",
+          "words": "We are investigating a problem affecting HealOS.ai. It began 20 days ago. No new error reports have been recorded since our last update. Our next update will follow within 30 minutes, or sooner if anything changes."
+        },
+        {
+          "at": "2026-12-28T04:02:58.933Z",
+          "words": "We are investigating a problem affecting HealOS.ai. It began 20 days ago. Our next update will follow within 30 minutes, or sooner if anything changes."
+        }
+      ]
     },
     {
       "id": "a0e56095-4b9e-4aa0-b619-466e23557b50",
@@ -1764,43 +1805,6 @@
     },
     {
       "id": "9a92f34d-79cf-4883-b979-0df8726423c8",
-      "impact": "Major outage",
-      "state": "ongoing",
-      "started_at": "2026-12-07T19:00:20.000Z",
-      "ended_at": null,
-      "updates": [
-        {
-          "at": "2026-12-28T07:17:05.460Z",
-          "words": "We are investigating a problem affecting HealOS.ai. It began 21 days ago. No new error reports have been recorded since our last update. Our next update will follow within 30 minutes, or sooner if anything changes."
-        },
-        {
-          "at": "2026-12-28T06:45:00.589Z",
-          "words": "We are investigating a problem affecting HealOS.ai. It began 21 days ago. No new error reports have been recorded since our last update. Our next update will follow within 30 minutes, or sooner if anything changes."
-        },
-        {
-          "at": "2026-12-28T06:12:35.472Z",
-          "words": "We are investigating a problem affecting HealOS.ai. It began 20 days ago. No new error reports have been recorded since our last update. Our next update will follow within 30 minutes, or sooner if anything changes."
-        },
-        {
-          "at": "2026-12-28T05:39:59.861Z",
-          "words": "We are investigating a problem affecting HealOS.ai. It began 20 days ago. No new error reports have been recorded since our last update. Our next update will follow within 30 minutes, or sooner if anything changes."
-        },
-        {
-          "at": "2026-12-28T05:05:45.059Z",
-          "words": "We are investigating a problem affecting HealOS.ai. It began 20 days ago. No new error reports have been recorded since our last update. Our next update will follow within 30 minutes, or sooner if anything changes."
-        },
-        {
-          "at": "2026-12-28T04:33:45.853Z",
-          "words": "We are investigating a problem affecting HealOS.ai. It began 20 days ago. No new error reports have been recorded since our last update. Our next update will follow within 30 minutes, or sooner if anything changes."
-        },
-        {
-          "at": "2026-12-28T04:02:58.933Z",
-          "words": "We are investigating a problem affecting HealOS.ai. It began 20 days ago. Our next update will follow within 30 minutes, or sooner if anything changes."
-        }
-      ]
-    },
-    {
-      "id": "9bf5f06e-f754-49bc-8bc7-becbea729838",
       "impact": "Major outage",
       "state": "ongoing",
       "started_at": "2026-12-07T19:00:20.000Z",
@@ -2752,19 +2756,19 @@
       "updates": []
     },
     {
-      "id": "39fd5d73-0698-4439-9216-af09a7299114",
-      "impact": "Major outage",
-      "state": "resolved",
-      "started_at": "2026-11-08T23:31:24.000Z",
-      "ended_at": "2026-11-10T00:14:44.000Z",
-      "updates": []
-    },
-    {
       "id": "5d30a2f2-db3f-42bc-b434-bf01d782ca66",
       "impact": "Major outage",
       "state": "resolved",
       "started_at": "2026-11-08T23:31:24.000Z",
       "ended_at": "2026-11-14T18:49:14.000Z",
+      "updates": []
+    },
+    {
+      "id": "39fd5d73-0698-4439-9216-af09a7299114",
+      "impact": "Major outage",
+      "state": "resolved",
+      "started_at": "2026-11-08T23:31:24.000Z",
+      "ended_at": "2026-11-10T00:14:44.000Z",
       "updates": []
     },
     {
@@ -2792,19 +2796,19 @@
       "updates": []
     },
     {
-      "id": "3ae778af-97f4-4b65-8be6-ed57f2c55d56",
-      "impact": "Degraded service",
-      "state": "resolved",
-      "started_at": "2026-11-03T14:32:02.000Z",
-      "ended_at": "2026-11-05T21:40:22.000Z",
-      "updates": []
-    },
-    {
       "id": "0d9d85a1-4b5e-4f71-b36f-68609cd25911",
       "impact": "Degraded service",
       "state": "resolved",
       "started_at": "2026-11-03T14:32:02.000Z",
       "ended_at": "2026-11-04T16:14:09.000Z",
+      "updates": []
+    },
+    {
+      "id": "3ae778af-97f4-4b65-8be6-ed57f2c55d56",
+      "impact": "Degraded service",
+      "state": "resolved",
+      "started_at": "2026-11-03T14:32:02.000Z",
+      "ended_at": "2026-11-05T21:40:22.000Z",
       "updates": []
     },
     {
